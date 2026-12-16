@@ -18,5 +18,7 @@ public class string_builder {
         StringBuilder d = new StringBuilder("Hello Java");
         d.reverse();
         System.out.println(d);
+        StringBuilder e = new StringBuilder("Java");
+        System.out.println(e.length());
     }
 }
