@@ -20,5 +20,11 @@ public class string_builder {
         System.out.println(d);
         StringBuilder e = new StringBuilder("Java");
         System.out.println(e.length());
+        StringBuilder f = new StringBuilder();
+        System.out.println(f.capacity());
+        System.out.println(e.capacity());
+        StringBuilder h = new StringBuilder("Jpva");
+        h.setCharAt(1,'a');
+        System.out.println(h);
     }
 }
