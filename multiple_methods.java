@@ -1,5 +1,5 @@
 
-public class mul {
+public class multiple_methods {
     static double calculateArea(double radius) {
         return 3.14 * radius * radius;
     }
