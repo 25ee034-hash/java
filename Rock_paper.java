@@ -5,14 +5,6 @@ public class rock_paper {
         Random r = new Random();
         return r.nextInt(3);
     }
-    static String getchoice(int choice){
-        if(choice == 0)
-            return"rock";
-        else if(choice == 1)
-            return"paper";
-        else
-            return"scissor";
-    }
     static void findwinner(int user, int computer){
         if(user==computer){
             System.out.println("its draw");
@@ -34,8 +26,8 @@ public class rock_paper {
         if(user<0||user>2){
             System.out.println("Invalid choice");
         }
-        getchoice(user);
         int computer = computerchoice();
+        System.out.println("Computer choice is "+computer);
         findwinner(user,computer);
     }
 }
