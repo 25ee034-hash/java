@@ -15,7 +15,7 @@ class poly {
         return b + a;
     }
 }
-public class method_overridding {
+public class method_overlloading {
     public static void main(String[] args) {
         poly s = new poly();
         System.out.println(s.add(2, 3));
