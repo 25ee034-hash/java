@@ -1,0 +1,18 @@
+public class Static {
+    String name;
+    static void displayCollage() {
+        System.out.println("NGP Collage");
+    }
+    void displayName() {
+        System.out.println("Student name:" + name);
+    }
+    public static void main(String[] args) {
+        Static.displayCollage();
+        Static s1 = new Static();
+        s1.name = "ABC";
+        s1.displayName();
+        Static s2 = new Static();
+        s2.name = "Mohan";
+        s2.displayName();
+    }
+}
